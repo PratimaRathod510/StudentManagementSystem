@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.vsidx
+
+# Node
+node_modules/
+build/
+
+# Environment
+appsettings.Development.json 
